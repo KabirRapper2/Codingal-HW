@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Basic Table Demonstration</title>
+
+</head>
+<body>
+
+    
+    <table aria-label="Example of a basic table">
+        <caption>Simple Product List</caption>
+        <thead>
+            <tr>
+                <th scope="col">#</th>
+                <th scope="col">Product</th>
+                <th scope="col">Category</th>
+                <th scope="col" class="small">Price</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">1</th>
+                <td>Notebook</td>
+                <td>Stationery</td>
+                <td>$3.50</td>
+            </tr>
+            <tr>
+                <th scope="row">2</th>
+                <td>Water Bottle</td>
+                <td>Accessories</td>
+                <td>$12.00</td>
+            </tr>
+            <tr>
+                <th scope="row">3</th>
+                <td>Wireless Mouse</td>
+                <td>Electronics</td>
+                <td>$25.00</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3">Total items</td>
+                <td>3</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <!-- Demonstration of colspan and rowspan -->
+    <table aria-label="Demonstration of colspan and rowspan">
+        <caption>Merged Cells Example</caption>
+        <thead>
+            <tr>
+                <th scope="col">Region</th>
+                <th scope="col">Q1</th>
+                <th scope="col">Q2</th>
+                <th scope="col">Total</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2">North</td>
+                <td>$5,000</td>
+                <td>$6,000</td>
+                <td rowspan="2">$11,000</td>
+            </tr>
+            <tr>
+                <td>$4,500</td>
+                <td>$5,500</td>
+            </tr>
+            <tr>
+                <td colspan="2">South (combined)</td>
+                <td>$8,000</td>
+                <td>$8,000</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p>Note: The first table is a simple product list, while the second demonstrates the use of colspan and rowspan attributes to merge cells.</p>
+</body>
+</html>
